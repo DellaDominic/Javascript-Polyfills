@@ -1,2 +1,2 @@
 # Javascript-Polyfills
-Contained important Polyfills in Javascript
+Containes important Polyfills in Javascript
